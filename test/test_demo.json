@@ -1,0 +1,592 @@
+{
+  "neuron_id": "ean-1",
+  "mem_slots": 5,
+  "graph_nodes": [
+    "entity:alex",
+    "utter:1754681472",
+    "entity:yesterday",
+    "entity:dislike",
+    "entity:favorite",
+    "entity:also"
+  ],
+  "graph_edges_count": 5,
+  "last_traces": [
+    {
+      "step": 1,
+      "input": "Hi, I am Alex and I love hiking and coffee.",
+      "time": 1754681472.082419,
+      "actions": [
+        {
+          "fact": {
+            "raw": "Hi, I am Alex and I love hiking and coffee",
+            "subject": "alex",
+            "verb": "likes",
+            "tokens": [
+              "Alex",
+              "love",
+              "hiking",
+              "coffee"
+            ],
+            "timestamp": 1754681472.0824242
+          },
+          "stat_score": 0.054374948261263406,
+          "memory_query": [],
+          "stat_boosted": false,
+          "graph_integration": "Created entity node entity:alex and linked utterance."
+        }
+      ],
+      "summary": {
+        "mem_recent": [
+          {
+            "tag": "fact",
+            "ts": 1754681472.0826628,
+            "val": {
+              "fact": {
+                "raw": "Hi, I am Alex and I love hiking and coffee",
+                "subject": "alex",
+                "verb": "likes",
+                "tokens": [
+                  "Alex",
+                  "love",
+                  "hiking",
+                  "coffee"
+                ],
+                "timestamp": 1754681472.0824242
+              },
+              "explanation": "Created entity node entity:alex and linked utterance."
+            }
+          }
+        ],
+        "num_nodes": 2,
+        "num_edges": 1
+      }
+    },
+    {
+      "step": 2,
+      "input": "Yesterday I travelled to Zurich and loved the old town.",
+      "time": 1754681472.082668,
+      "actions": [
+        {
+          "fact": {
+            "raw": "Yesterday I travelled to Zurich and loved the old town",
+            "subject": "yesterday",
+            "verb": "likes",
+            "tokens": [
+              "Yesterday",
+              "travelled",
+              "Zurich",
+              "loved",
+              "town"
+            ],
+            "timestamp": 1754681472.082672
+          },
+          "stat_score": -0.1463094564468472,
+          "memory_query": [
+            {
+              "sim": -0.14752982556819916,
+              "val": {
+                "fact": {
+                  "raw": "Hi, I am Alex and I love hiking and coffee",
+                  "subject": "alex",
+                  "verb": "likes",
+                  "tokens": [
+                    "Alex",
+                    "love",
+                    "hiking",
+                    "coffee"
+                  ],
+                  "timestamp": 1754681472.0824242
+                },
+                "explanation": "Created entity node entity:alex and linked utterance."
+              }
+            }
+          ],
+          "stat_boosted": false,
+          "graph_integration": "Created entity node entity:yesterday and linked utterance."
+        }
+      ],
+      "summary": {
+        "mem_recent": [
+          {
+            "tag": "fact",
+            "ts": 1754681472.0826628,
+            "val": {
+              "fact": {
+                "raw": "Hi, I am Alex and I love hiking and coffee",
+                "subject": "alex",
+                "verb": "likes",
+                "tokens": [
+                  "Alex",
+                  "love",
+                  "hiking",
+                  "coffee"
+                ],
+                "timestamp": 1754681472.0824242
+              },
+              "explanation": "Created entity node entity:alex and linked utterance."
+            }
+          },
+          {
+            "tag": "fact",
+            "ts": 1754681472.0829172,
+            "val": {
+              "fact": {
+                "raw": "Yesterday I travelled to Zurich and loved the old town",
+                "subject": "yesterday",
+                "verb": "likes",
+                "tokens": [
+                  "Yesterday",
+                  "travelled",
+                  "Zurich",
+                  "loved",
+                  "town"
+                ],
+                "timestamp": 1754681472.082672
+              },
+              "explanation": "Created entity node entity:yesterday and linked utterance."
+            }
+          }
+        ],
+        "num_nodes": 3,
+        "num_edges": 2
+      }
+    },
+    {
+      "step": 3,
+      "input": "I dislike loud music but I love jazz.",
+      "time": 1754681472.082923,
+      "actions": [
+        {
+          "fact": {
+            "raw": "I dislike loud music but I love jazz",
+            "subject": "dislike",
+            "verb": "is",
+            "tokens": [
+              "dislike",
+              "loud",
+              "music",
+              "love",
+              "jazz"
+            ],
+            "timestamp": 1754681472.082931
+          },
+          "stat_score": -0.13914713461741235,
+          "memory_query": [
+            {
+              "sim": 0.06004468724131584,
+              "val": {
+                "fact": {
+                  "raw": "Yesterday I travelled to Zurich and loved the old town",
+                  "subject": "yesterday",
+                  "verb": "likes",
+                  "tokens": [
+                    "Yesterday",
+                    "travelled",
+                    "Zurich",
+                    "loved",
+                    "town"
+                  ],
+                  "timestamp": 1754681472.082672
+                },
+                "explanation": "Created entity node entity:yesterday and linked utterance."
+              }
+            },
+            {
+              "sim": -0.10470899194478989,
+              "val": {
+                "fact": {
+                  "raw": "Hi, I am Alex and I love hiking and coffee",
+                  "subject": "alex",
+                  "verb": "likes",
+                  "tokens": [
+                    "Alex",
+                    "love",
+                    "hiking",
+                    "coffee"
+                  ],
+                  "timestamp": 1754681472.0824242
+                },
+                "explanation": "Created entity node entity:alex and linked utterance."
+              }
+            }
+          ],
+          "stat_boosted": false,
+          "graph_integration": "Created entity node entity:dislike and linked utterance."
+        }
+      ],
+      "summary": {
+        "mem_recent": [
+          {
+            "tag": "fact",
+            "ts": 1754681472.0826628,
+            "val": {
+              "fact": {
+                "raw": "Hi, I am Alex and I love hiking and coffee",
+                "subject": "alex",
+                "verb": "likes",
+                "tokens": [
+                  "Alex",
+                  "love",
+                  "hiking",
+                  "coffee"
+                ],
+                "timestamp": 1754681472.0824242
+              },
+              "explanation": "Created entity node entity:alex and linked utterance."
+            }
+          },
+          {
+            "tag": "fact",
+            "ts": 1754681472.0829172,
+            "val": {
+              "fact": {
+                "raw": "Yesterday I travelled to Zurich and loved the old town",
+                "subject": "yesterday",
+                "verb": "likes",
+                "tokens": [
+                  "Yesterday",
+                  "travelled",
+                  "Zurich",
+                  "loved",
+                  "town"
+                ],
+                "timestamp": 1754681472.082672
+              },
+              "explanation": "Created entity node entity:yesterday and linked utterance."
+            }
+          },
+          {
+            "tag": "fact",
+            "ts": 1754681472.083162,
+            "val": {
+              "fact": {
+                "raw": "I dislike loud music but I love jazz",
+                "subject": "dislike",
+                "verb": "is",
+                "tokens": [
+                  "dislike",
+                  "loud",
+                  "music",
+                  "love",
+                  "jazz"
+                ],
+                "timestamp": 1754681472.082931
+              },
+              "explanation": "Created entity node entity:dislike and linked utterance."
+            }
+          }
+        ],
+        "num_nodes": 4,
+        "num_edges": 3
+      }
+    },
+    {
+      "step": 4,
+      "input": "My favorite food is sushi and I like trying local cuisines.",
+      "time": 1754681472.083165,
+      "actions": [
+        {
+          "fact": {
+            "raw": "My favorite food is sushi and I like trying local cuisines",
+            "subject": "favorite",
+            "verb": "is",
+            "tokens": [
+              "favorite",
+              "food",
+              "sushi",
+              "like",
+              "trying",
+              "local",
+              "cuisines"
+            ],
+            "timestamp": 1754681472.083169
+          },
+          "stat_score": -0.025940379412294857,
+          "memory_query": [
+            {
+              "sim": 0.1113896518945694,
+              "val": {
+                "fact": {
+                  "raw": "I dislike loud music but I love jazz",
+                  "subject": "dislike",
+                  "verb": "is",
+                  "tokens": [
+                    "dislike",
+                    "loud",
+                    "music",
+                    "love",
+                    "jazz"
+                  ],
+                  "timestamp": 1754681472.082931
+                },
+                "explanation": "Created entity node entity:dislike and linked utterance."
+              }
+            },
+            {
+              "sim": -0.08902158588171005,
+              "val": {
+                "fact": {
+                  "raw": "Yesterday I travelled to Zurich and loved the old town",
+                  "subject": "yesterday",
+                  "verb": "likes",
+                  "tokens": [
+                    "Yesterday",
+                    "travelled",
+                    "Zurich",
+                    "loved",
+                    "town"
+                  ],
+                  "timestamp": 1754681472.082672
+                },
+                "explanation": "Created entity node entity:yesterday and linked utterance."
+              }
+            },
+            {
+              "sim": -0.23069393634796143,
+              "val": {
+                "fact": {
+                  "raw": "Hi, I am Alex and I love hiking and coffee",
+                  "subject": "alex",
+                  "verb": "likes",
+                  "tokens": [
+                    "Alex",
+                    "love",
+                    "hiking",
+                    "coffee"
+                  ],
+                  "timestamp": 1754681472.0824242
+                },
+                "explanation": "Created entity node entity:alex and linked utterance."
+              }
+            }
+          ],
+          "stat_boosted": false,
+          "graph_integration": "Created entity node entity:favorite and linked utterance."
+        }
+      ],
+      "summary": {
+        "mem_recent": [
+          {
+            "tag": "fact",
+            "ts": 1754681472.0829172,
+            "val": {
+              "fact": {
+                "raw": "Yesterday I travelled to Zurich and loved the old town",
+                "subject": "yesterday",
+                "verb": "likes",
+                "tokens": [
+                  "Yesterday",
+                  "travelled",
+                  "Zurich",
+                  "loved",
+                  "town"
+                ],
+                "timestamp": 1754681472.082672
+              },
+              "explanation": "Created entity node entity:yesterday and linked utterance."
+            }
+          },
+          {
+            "tag": "fact",
+            "ts": 1754681472.083162,
+            "val": {
+              "fact": {
+                "raw": "I dislike loud music but I love jazz",
+                "subject": "dislike",
+                "verb": "is",
+                "tokens": [
+                  "dislike",
+                  "loud",
+                  "music",
+                  "love",
+                  "jazz"
+                ],
+                "timestamp": 1754681472.082931
+              },
+              "explanation": "Created entity node entity:dislike and linked utterance."
+            }
+          },
+          {
+            "tag": "fact",
+            "ts": 1754681472.083392,
+            "val": {
+              "fact": {
+                "raw": "My favorite food is sushi and I like trying local cuisines",
+                "subject": "favorite",
+                "verb": "is",
+                "tokens": [
+                  "favorite",
+                  "food",
+                  "sushi",
+                  "like",
+                  "trying",
+                  "local",
+                  "cuisines"
+                ],
+                "timestamp": 1754681472.083169
+              },
+              "explanation": "Created entity node entity:favorite and linked utterance."
+            }
+          }
+        ],
+        "num_nodes": 5,
+        "num_edges": 4
+      }
+    },
+    {
+      "step": 5,
+      "input": "I also love coffee in the morning but sometimes prefer tea.",
+      "time": 1754681472.0833962,
+      "actions": [
+        {
+          "fact": {
+            "raw": "I also love coffee in the morning but sometimes prefer tea",
+            "subject": "also",
+            "verb": "likes",
+            "tokens": [
+              "also",
+              "love",
+              "coffee",
+              "morning",
+              "sometimes",
+              "prefer"
+            ],
+            "timestamp": 1754681472.0834
+          },
+          "stat_score": 0.06496002893996902,
+          "memory_query": [
+            {
+              "sim": 0.20885469019412994,
+              "val": {
+                "fact": {
+                  "raw": "Hi, I am Alex and I love hiking and coffee",
+                  "subject": "alex",
+                  "verb": "likes",
+                  "tokens": [
+                    "Alex",
+                    "love",
+                    "hiking",
+                    "coffee"
+                  ],
+                  "timestamp": 1754681472.0824242
+                },
+                "explanation": "Created entity node entity:alex and linked utterance."
+              }
+            },
+            {
+              "sim": 0.11135642230510712,
+              "val": {
+                "fact": {
+                  "raw": "I dislike loud music but I love jazz",
+                  "subject": "dislike",
+                  "verb": "is",
+                  "tokens": [
+                    "dislike",
+                    "loud",
+                    "music",
+                    "love",
+                    "jazz"
+                  ],
+                  "timestamp": 1754681472.082931
+                },
+                "explanation": "Created entity node entity:dislike and linked utterance."
+              }
+            },
+            {
+              "sim": 0.1082971915602684,
+              "val": {
+                "fact": {
+                  "raw": "My favorite food is sushi and I like trying local cuisines",
+                  "subject": "favorite",
+                  "verb": "is",
+                  "tokens": [
+                    "favorite",
+                    "food",
+                    "sushi",
+                    "like",
+                    "trying",
+                    "local",
+                    "cuisines"
+                  ],
+                  "timestamp": 1754681472.083169
+                },
+                "explanation": "Created entity node entity:favorite and linked utterance."
+              }
+            }
+          ],
+          "stat_boosted": false,
+          "graph_integration": "Created entity node entity:also and linked utterance."
+        }
+      ],
+      "summary": {
+        "mem_recent": [
+          {
+            "tag": "fact",
+            "ts": 1754681472.083162,
+            "val": {
+              "fact": {
+                "raw": "I dislike loud music but I love jazz",
+                "subject": "dislike",
+                "verb": "is",
+                "tokens": [
+                  "dislike",
+                  "loud",
+                  "music",
+                  "love",
+                  "jazz"
+                ],
+                "timestamp": 1754681472.082931
+              },
+              "explanation": "Created entity node entity:dislike and linked utterance."
+            }
+          },
+          {
+            "tag": "fact",
+            "ts": 1754681472.083392,
+            "val": {
+              "fact": {
+                "raw": "My favorite food is sushi and I like trying local cuisines",
+                "subject": "favorite",
+                "verb": "is",
+                "tokens": [
+                  "favorite",
+                  "food",
+                  "sushi",
+                  "like",
+                  "trying",
+                  "local",
+                  "cuisines"
+                ],
+                "timestamp": 1754681472.083169
+              },
+              "explanation": "Created entity node entity:favorite and linked utterance."
+            }
+          },
+          {
+            "tag": "fact",
+            "ts": 1754681472.08362,
+            "val": {
+              "fact": {
+                "raw": "I also love coffee in the morning but sometimes prefer tea",
+                "subject": "also",
+                "verb": "likes",
+                "tokens": [
+                  "also",
+                  "love",
+                  "coffee",
+                  "morning",
+                  "sometimes",
+                  "prefer"
+                ],
+                "timestamp": 1754681472.0834
+              },
+              "explanation": "Created entity node entity:also and linked utterance."
+            }
+          }
+        ],
+        "num_nodes": 6,
+        "num_edges": 5
+      }
+    }
+  ]
+}
